@@ -1,0 +1,20 @@
+{
+  "name": "byte-kong",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A retro arcade climbing game about dodging bugs",
+  "author": "Yassine Azmi",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "node src/game.test.ts"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}

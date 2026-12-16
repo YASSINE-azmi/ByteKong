@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Byte Kong: climb the girders, jump the bugs, grab the diploma. A tiny retro arcade game." />
+    <title>Byte Kong</title>
+    <link rel="icon" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <main class="cabinet">
+      <div class="screen"><canvas id="game" role="img" aria-label="Byte Kong arcade game"></canvas></div>
+      <div class="panel">
+        <span>BYTE KONG</span>
+        <button type="button" id="mute">SFX ON</button>
+        <button type="button" data-key="KeyR">RESTART</button>
+      </div>
+    </main>
+    <div class="touch" id="touch">
+      <div class="pad">
+        <button type="button" data-key="ArrowUp" aria-label="Climb up">^</button>
+        <button type="button" data-key="ArrowLeft" aria-label="Move left">&lt;</button>
+        <button type="button" data-key="ArrowDown" aria-label="Climb down">v</button>
+        <button type="button" data-key="ArrowRight" aria-label="Move right">&gt;</button>
+      </div>
+      <button type="button" class="jump" data-key="Space" aria-label="Jump or start">JUMP</button>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
